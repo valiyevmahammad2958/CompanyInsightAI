@@ -1,0 +1,6 @@
+company_env/
+.env
+__pycache__/
+*.pyc
+.vscode/
+.pytest_cache/
